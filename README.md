@@ -31,6 +31,7 @@
 - 🛡️ [ismjs](https://github.com/ismjs/ismjs) - TypeScript codec to format, parse, and validate U.S. Government Information Security Markings (ISM)
 - 🎮 [crumblins](https://crumblins.com) - A puzzle game about saving small, trusting creatures from a world built to crumble them.
 - 💬 [tightbeam](https://github.com/nerdstep/tightbeam) - Private peer-to-peer chat between two people on the same network
+- 🖥️ [roci](https://github.com/nerdstep/roci) - A small Windows app that helps you find out why your PC feels slow
 - 🤓 [nerdstep.com](https://nerdstep.com) - My home page
 
 ## Connect
